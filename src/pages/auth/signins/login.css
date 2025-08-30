@@ -1,0 +1,251 @@
+.glass-effect {
+    background: rgba(255, 255, 255, 0.12) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    color: #fff;
+}
+
+.login-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #ff8a00, #e52e71);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #6e8efb, #a777e3);
+    border: none;
+    transition: background 0.4s ease;
+}
+
+.btn-gradient:hover {
+    background: linear-gradient(90deg, #43cea2, #185a9d);
+}
+
+.form-control {
+    border: none;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(110, 142, 251, 0.4);
+}
+
+.small-text {
+    font-size: 0.9rem;
+}
+
+.custom-card-title {
+    -webkit-text-fill-color: #0000;
+    text-fill-color: #0000;
+    animation: textShine 4s ease-in-out infinite alternate;
+    background: linear-gradient(90deg, #080808 20%, rgb(232, 4, 167) 30%, #8b00ff 70%, #080808 80%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-size: 300% auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder !important;
+    text-transform: uppercase;
+}
+
+@keyframes textShine {
+    0% {
+        background-position: 0 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+.heading-border {
+    position: relative;
+    height: 4px;
+    width: 100%;
+    background: linear-gradient(90deg, #ff8a00, #e52e71, #6e8efb, #43cea2);
+    background-size: 300% 100%;
+    border-radius: 5px;
+    animation: glossyBorder 4s linear infinite;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.heading-border:hover {
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+}
+
+.heading-border::after {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: -60%;
+    width: 60%;
+    height: 24px;
+    background: rgba(255, 255, 255, 0.4);
+    filter: blur(8px);
+    transform: skewX(-25deg);
+    animation: shimmerBeam 4s linear infinite;
+    opacity: 0;
+}
+
+@keyframes glossyBorder {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 150% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes shimmerBeam {
+    0% {
+        left: -60%;
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    50% {
+        left: 50%;
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        left: 120%;
+        opacity: 0;
+    }
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.social-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    color: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-btn.google {
+    background: #db4437;
+}
+
+.social-btn.facebook {
+    background: #3b5998;
+}
+
+.social-btn.github {
+    background: #333;
+}
+
+.social-btn.linkedin {
+    background: #0077b5;
+}
+
+.social-btn.twitter {
+    background: #1da1f2;
+}
+
+.social-btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+}
+
+.social-btn::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 80%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.5);
+    filter: blur(8px);
+    transform: skewX(-25deg);
+    opacity: 0;
+}
+
+.social-btn:hover::after {
+    animation: iconShimmer 1.8s linear forwards;
+}
+
+@keyframes iconShimmer {
+    0% {
+        left: -60%;
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    50% {
+        left: 50%;
+        opacity: 0.8;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        left: 120%;
+        opacity: 0;
+    }
+}
+
+.signinup-text {
+    font-weight: bold;
+    background: linear-gradient(270deg,
+            rgb(253, 255, 8),
+            rgb(255, 230, 50),
+            rgb(255, 210, 0),
+            rgb(253, 255, 8));
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: yellowGradientFlow 5s ease infinite;
+}
+
+@keyframes yellowGradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
